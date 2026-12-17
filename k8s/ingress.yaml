@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: inventaris-ingress
+  namespace: inventaris
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - imel.fti.ukdw.ac.id
+      secretName: inventaris-tls
+  rules:
+    - host: imel.fti.ukdw.ac.id
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: inventaris-service
+                port:
+                  number: 80
