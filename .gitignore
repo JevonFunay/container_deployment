@@ -5,3 +5,9 @@ node_modules/
 *.log
 coverage/
 .DS_Store
+
+# Terraform & secrets
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars

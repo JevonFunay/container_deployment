@@ -1,0 +1,7 @@
+aws_region          = "us-east-1"
+instance_type       = "t3.medium"
+elastic_ip          = "184.193.170.18"
+db_name             = "inventaris"
+db_user             = "inventaris"
+db_password         = "GANTI_PASSWORD_DB"
+mysql_root_password = "GANTI_PASSWORD_ROOT"
